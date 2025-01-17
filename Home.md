@@ -30,12 +30,14 @@ Welcome to the Next.js Boilerplate wiki! This documentation will help you unders
 ## Architecture
 
 ### Project Structure
+```
 nextjs-boilerplate/
 ├── app/ # App router pages and API routes
 ├── components/ # Reusable React components
 ├── lib/ # Utility functions and configurations
 ├── public/ # Static assets
 └── styles/ # Global styles and Tailwind config
+```
 
 ### Key Technologies
 - **Framework**: Next.js 15 with App Router
