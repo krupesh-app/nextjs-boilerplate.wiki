@@ -61,9 +61,11 @@ nextjs-boilerplate/
 ### Implementation Details
 The authentication system is implemented using NextAuth.js with MongoDB adapter. Key files:
 
+```
 javascript:app/api/auth/[...nextauth]/route.js
 startLine: 1
 endLine: 44
+```
 
 ## Payment Integration
 
@@ -79,15 +81,17 @@ endLine: 44
 4. Payment verification and subscription activation
 
 Key implementation files:
+```
 javascript:app/api/razorpay/route.js
 startLine: 1
 endLine: 37
-
+```
 
 ## Environment Setup
 
 ### Required Environment Variables
 
+```
 env
 MongoDB
 MONGODB_URI=your_mongodb_uri
@@ -102,7 +106,7 @@ RESEND_API_KEY=your_resend_api_key
 Razorpay
 RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-
+```
 
 ## Development Guidelines
 
